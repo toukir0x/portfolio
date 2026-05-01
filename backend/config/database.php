@@ -5,10 +5,15 @@
 //  Edit credentials to match your server setup
 // ─────────────────────────────────────────────
 
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'portfolio_db');
-define('DB_USER', 'root');       // ← change to your MySQL user
-define('DB_PASS', 'clear');           // ← change to your MySQL password
+// define('DB_HOST', 'localhost');
+// define('DB_NAME', 'portfolio_db');
+// define('DB_USER', 'root');       // ← change to your MySQL user
+// define('DB_PASS', 'clear');           // ← change to your MySQL password
+// define('DB_CHARSET', 'utf8mb4');
+define('DB_HOST', 'sql100.infinityfree.com');
+define('DB_NAME', 'if0_41761984_portfolio');
+define('DB_USER', 'if0_41761984');     
+define('DB_PASS', 'Toukir877');         
 define('DB_CHARSET', 'utf8mb4');
 
 function getDB(): PDO {

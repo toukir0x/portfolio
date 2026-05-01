@@ -33,16 +33,16 @@ export default function Hero() {
             alignItems: "center",
             justifyContent: "center",
             margin: "0 auto 32px",
-            fontSize: 30,
+            fontSize: 150,
             fontWeight: 700,
             color: "#06080f",
             boxShadow: "0 0 0 6px rgba(94,234,212,0.12)",
           }}
-        >
-          <img
+        >TA
+          {/* <img
             style={{ width: 288, height: 288, borderRadius: "50%" }}
-            src="../../toukir_pro.png"
-          />
+            src="../toukir_pro.png"
+          /> */}
         </div>
 
         <p className="section-label">Available for opportunities</p>

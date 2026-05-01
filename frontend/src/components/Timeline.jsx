@@ -20,7 +20,7 @@ export default function Timeline() {
   return (
     <div style={{ background: 'var(--bg-subtle)' }}>
       <div className="container">
-        <p className="section-label">My journey</p>
+        <p className="section-label" style={{ paddingTop:20 }}>My journey</p>
         <h2 className="section-title">Experience & Education</h2>
         <p style={{ color: 'var(--muted)', maxWidth: 520, marginBottom: 60 }}>
           A timeline of my professional experience, academic background, and certifications.
