@@ -4,9 +4,9 @@
 //  Change BASE_URL to your PHP server path
 // ─────────────────────────────────────────────
 
-// export const BASE_URL = "http://localhost/portfolio/backend/api";
+// export const BASE_URL = "http://localhost:8081/portfolio/backend/api";
 // Production example:
-export const BASE_URL = 'http://toukir0x.infinityfree.me/backend/api';
+export const BASE_URL = 'https://toukir0x.infinityfree.me/backend/api';
 
 async function request(endpoint, options = {}) {
   const url = `${BASE_URL}/${endpoint}`;

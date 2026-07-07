@@ -1,6 +1,7 @@
 // src/components/Hero.jsx
-import { useApi } from '../hooks/useApi';
-import { api }   from '../utils/api';
+import { useApi } from "../hooks/useApi";
+import { api } from "../utils/api";
+import  pic  from "../assets/toukir_pro.png";
 
 export default function Hero() {
   const { data: profile, loading } = useApi(api.getProfile);
@@ -25,7 +26,7 @@ export default function Hero() {
         <div
           style={{
             width: 288,
-            height: 288,
+            height: 300,
             borderRadius: "50%",
             background:
               "linear-gradient(135deg, var(--accent), var(--accent2))",
@@ -38,11 +39,12 @@ export default function Hero() {
             color: "#06080f",
             boxShadow: "0 0 0 6px rgba(94,234,212,0.12)",
           }}
-        >TA
-          {/* <img
-            style={{ width: 288, height: 288, borderRadius: "50%" }}
-            src="../toukir_pro.png"
-          /> */}
+        >
+          <img
+            style={{ width: 288, height: 300, borderRadius: "50%" }}
+            src={pic}
+            alt="TA"
+          />
         </div>
 
         <p className="section-label">Available for opportunities</p>

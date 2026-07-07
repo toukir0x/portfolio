@@ -19,4 +19,5 @@ export default defineConfig({
     outDir: "../backend/public", // serves built React from PHP root
     emptyOutDir: true,
   },
+  base: "./", // relative paths for assets
 });
